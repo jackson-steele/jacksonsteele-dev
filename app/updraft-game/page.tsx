@@ -81,7 +81,7 @@ export default function UpdraftGamePage() {
           </figure>
 
           <p className="mt-6" style={bodyStyle}>
-            I was still an MBA student at the time, and once I&apos;d finished Updraft (mid-February), I demo&apos;d it at
+            I was still an MBA student at the time, and once I&apos;d finished Updraft (mid-April), I demo&apos;d it at
             an AI fair for MBA students in my program.
           </p>
 
@@ -120,25 +120,16 @@ export default function UpdraftGamePage() {
         <section>
           <h3 className="mb-6" style={headingStyle}>Updraft v2</h3>
           <p style={bodyStyle}>
-            Months later (after graduation), I was wrapping up my{" "}
-            <Link href="/museum-business/" className="underline">
-              museum business
-            </Link>{" "}
-            and I had a couple of weeks left before we were expecting a baby. I didn&apos;t want to dive back into the
-            beginning of my{" "}
-            <Ext href="https://jacksonwsteele.substack.com/p/how-to-come-up-with-actually-good">six-step plan</Ext>,
-            choosing a customer and interviewing them, just to pause a few weeks later. I just wanted to build something.
+            As I was approaching graduation, I realized I had never built a product end-to-end before. I wanted to 
+            have that experience with my own product. We were also expecting a baby in September, and while I would 
+            never fault anyone for doing this, I didn&apos;t love the idea of starting a job and immediately going 
+            on a parental leave. I decided that the timing was perfect for me to build something myself, have my own 
+            parental leave, and then re-enter the job market.
           </p>
           <p className="mt-4" style={bodyStyle}>
-            I&apos;d been thinking about Updraft ever since finishing v1 back in February, and I really believe
-            there&apos;s untapped potential with motion-capture technology, so I decided to update Updraft based on what
-            I&apos;d learned at the AI fair and then use it as a demo to help potential future customers
-            <sup>
-              <a href="#footnote-1" id="footnote-ref-1" className="underline">
-                [1]
-              </a>
-            </sup>{" "}
-            understand what I was talking about when I discussed motion-capture technology.
+            I&apos;d been thinking about Updraft ever since finishing v1 back in April. I really thought that Updraft
+            could be an amazing game, and I believe there&apos;s untapped potential with motion-capture technology, so I 
+            decided to focus on re-making Updraft based on what I&apos;d learned at the AI fair.
           </p>
           <p className="mt-4" style={bodyStyle}>
             During the update process, I created two new game modes to complement the original (collect as many coins as
@@ -157,22 +148,19 @@ export default function UpdraftGamePage() {
             player, so they could play in a crowded room.
           </p>
           <p className="mt-4" style={bodyStyle}>
-            During this process, I actually did talk to one physical therapist to get his thoughts on the idea, but I came
-            to an unexpected realization: I really enjoyed just making a video game. Without worrying about the economics
-            or the business model, or how it would support future entrepreneurial endeavors, I really liked making
-            something that people wanted to play.
-          </p>
-          <p className="mt-4" style={bodyStyle}>
-            Based on that experience, I made a big decision&mdash;I wanted to return to the workforce. I loved the idea of
-            being a hobby indie developer to satiate my creative itch, and I wanted to be on a team again, and I wanted to
-            spend my time creating something with an amazing customer experience. I love making things that people love
-            to use, and I thought I could focus on my favorite parts of the job and make a real difference as a product
-            manager at the right company.
-          </p>
-          <p className="mt-4" style={bodyStyle}>
             Once I&apos;d finished making Updraft v2, I playtested it with some friends, made some adjustments, and
             launched it on itch.io. <Ext href="https://jacksonsteele.itch.io/updraft">You can download it here</Ext>, and
             I&apos;m really happy with how it turned out.
+          </p>
+          <p className="mt-4" style={bodyStyle}>
+            I enjoyed making Updraft more than I thought I would. It&apos;s hard to describe how satisfying it is 
+            to make something that people want to play.
+          </p>
+          <p className="mt-4" style={bodyStyle}>
+            Now that I&apos;ve finished making and publishing Updraft (and finished my parental leave), I&apos;m rejoining 
+            the workforce. I&apos;m excited to be on a team again, and based on this experience, I want to
+            find a team that cares about creating an amazing customer experience. I love making things that people love
+            to use, and I think I can make a real difference as a product manager at the right company.
           </p>
           <div className="mt-6">
             <YouTube id="NVLpg3Aaofw" title="Updraft v2 trailer" />
@@ -221,18 +209,6 @@ export default function UpdraftGamePage() {
             <YouTube id="3OiqVSlWoRQ" title="Updraft VR/AR trailer" />
           </div>
         </section>
-
-        <aside className="border-t border-gray-200 pt-6">
-          <p id="footnote-1" style={{ fontSize: "14px", color: "rgba(0,0,0,0.6)" }}>
-            <a href="#footnote-ref-1" className="underline">
-              [1]
-            </a>{" "}
-            At the time, I had a couple options in mind. One was physical therapists, where I would make Updraft-esque
-            games around physical therapy home workouts to encourage patients to do their exercises (since so many
-            don&apos;t). I also was considering creating physical installations in places like museums, airports, malls,
-            or anywhere else that might make sense.
-          </p>
-        </aside>
       </div>
 
       <CallToAction />

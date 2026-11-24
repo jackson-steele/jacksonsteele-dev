@@ -30,18 +30,18 @@ const highlights: Highlight[] = [
     teaser: "At IDeaS, I experienced different phases of the product development process through four intern projects, from initial research to a phased launch with enterprise clients.",
   },
   {
-    src: "/images/main/highlight-cards/museum-cover-photo.webp",
-    title: "Small Museum Business",
-    subtitle: "User Research & Experimentation",
-    href: "/museum-business",
-    teaser: "At the end of my MBA, I decided to try out entrepreneurship. I decided I wanted my customers to be small museums, and I used experiments to test my hypotheses before building.",
-  },
-  {
     src: "/images/main/highlight-cards/updraft-cover-photo.webp",
     title: "Updraft",
     subtitle: "Motion-Capture Video Game",
     href: "/updraft-game",
     teaser: "Updraft is a motion-capture game where you fly a plane with your arms. I built it, playtested it, rebuilt it, and then ported it to VR/AR for Meta Quest.",
+  },
+  {
+    src: "/images/personal-projects/statistically-nearest-spider-card.webp",
+    title: "Statistically Nearest Spider",
+    subtitle: "How far away is the nearest spider?",
+    href: "/personal-projects/statistically-nearest-spider/",
+    teaser: "It’s commonly claimed that you’re never more than 3 feet away from a spider. I did the math, using your location to estimate the distance to the nearest spider.",
   },
   {
     src: "/images/main/highlight-cards/kellogg.webp",
@@ -175,7 +175,7 @@ export default function HomePage() {
             <div>
               <h5>Think like a Scientist</h5>
               <p style={{ color: "rgba(0,0,0,0.7)", fontSize: "20px" }}>
-                As a scientist, I learned to tackle difficult problems by deconstructing them into bite-sized chunks that I can solve using data and experiments.
+                As an astrophysicist, I learned to tackle galaxy-sized problems by deconstructing them into bite-sized chunks that I can solve using data and experiments.
               </p>
             </div>
             <div>
