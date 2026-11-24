@@ -29,6 +29,20 @@ const projects: ProjectCard[] = [
     primaryButton: { label: "Learn more", href: "/personal-projects/webcam-based-motion-capture" },
   },
   {
+    image: "/images/personal-projects/gesture-lab-card.webp",
+    title: "Gesture Lab",
+    description:
+      "A workbench for designing, testing, and exporting webcam gestures, so I can stop hand-tuning thresholds in code.",
+    primaryButton: { label: "Learn more", href: "/personal-projects/gesture-lab" },
+  },
+  {
+    image: "/images/personal-projects/gesture-controller-card.webp",
+    title: "Gesture Controller",
+    description:
+      "A Mac menu bar app that watches my webcam and turns head gestures into keyboard shortcuts.",
+    primaryButton: { label: "Learn more", href: "/personal-projects/gesture-controller" },
+  },
+  {
     image: "/images/personal-projects/statistically-nearest-spider-card.webp",
     title: "Statistically Nearest Spider",
     description:
